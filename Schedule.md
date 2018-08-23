@@ -1,4 +1,5 @@
 CC Biostatistics Journal Club is held monthly in Building 500, 2nd floor, Room N2223 at 9:30 AM
+
 Materials will up added following the meeting
 
  Date               | Topic/Title                 | Overview                                |Presenters     | Materials 
