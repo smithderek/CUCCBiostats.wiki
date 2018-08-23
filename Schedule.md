@@ -4,8 +4,10 @@ Materials will up added following the meeting
 
  Date               | Topic/Title                 | Overview                                |Presenters     | Materials 
  -------------      | --------------------------- | --------------------------------------- | ------------- | ------------
- August 14, 2018    | What can CARET do for you?        | Overview of CARET and how it can be used to streamline training, tuning, and testing prediction models in R.| Derek Smith |[CARET Presentation](https://github.com/smithderek/CUCCBiostats/blob/master/Presentations/CARET%20Presentation/CARET%20Overview.pdf) [RMarkdown CARET Example](https://github.com/smithderek/CUCCBiostats/blob/master/Presentations/CARET%20Presentation/CARETpredictSPM.html)
+ August 14, 2018    | What can CARET do for you?        | Overview of the CARET package and how it can be used to streamline training, tuning, and testing prediction models in R.| Derek Smith |[Presentation](https://github.com/smithderek/CUCCBiostats/blob/master/Presentations/CARET%20Presentation/CARET%20Overview.pdf), [RMarkdown Example](https://github.com/smithderek/CUCCBiostats/blob/master/Presentations/CARET%20Presentation/CARETpredictSPM.html)
  September 11, 2018 | Randomization in Redcap     | Demo on how to use the Randomization module within Redcap and how to create a randomization scheme in R that can be uploaded into Redcap. Note: we use R to create the randomization scheme in this presentation, but it can be created using any program (i.e. SAS).|Claire Levek and Kristen Campbell | 
  October 9, 2018    | Missing Data and the MICE package| | Michael Daniels | 
  November 13, 2018  | | | | 
  December 11, 2018  | | | | 
+
+
