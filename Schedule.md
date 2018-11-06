@@ -10,6 +10,6 @@ Materials will up added following the meeting
  November 13, 2018  | SAS PROC SQL | One of the primary utilities of Structured Query Language (SQL) is its ability to query data, which is the process of extracting data into a report.  Understanding how to query data is necessary to perform other processes such as performing subqueries, concatenating data using set operators, and combining data horizontally using joins.  Jud will teach how to use all clauses in a SELECT statement to query data. **Note: this seminar will be in the Cancer Center board room (6th floor building 500 from 11am-1pm)**| Jud Blatchford| 
  December 11, 2018  | | | | 
 Past Presentations| | | | 
-| PROC GLIMMIX|Overview of generalized Linear Mixed Models in SAS using PROC GLIMMIX | Bryan McNair| [Resources](https://github.com/smithderek/CUCCBiostats/tree/master/Presentations/Randomization%20in%20Redcap)
+| PROC GLIMMIX|Overview of generalized Linear Mixed Models in SAS using PROC GLIMMIX | Bryan McNair| [Resources](https://github.com/smithderek/CUCCBiostats/tree/master/Presentations/PROC%20GLIMMIX)
 
 
