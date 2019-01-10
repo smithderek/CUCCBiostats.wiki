@@ -1,8 +1,19 @@
-CC Biostatistics Journal Club is held monthly in Building 500, 2nd floor, Room N2223 at 9:30 AM
-
+**Location and Details:**\
+CC Biostatistics Journal Club is held monthly in Building 500, 2nd floor, Room N2223 at 9:30 AM\
 Materials will be added following the meeting
 
+***
+
+
+**Upcoming Presentations**
+
  Date               | Topic/Title                 | Overview                                |Presenters     | Materials 
+ -------------      | --------------------------- | --------------------------------------- | ------------- | ------------
+February 12, 2019  | Missing Data in SAS | Missing data workflow and imputation techniques in SAS.|Dexiang Gao | 
+
+**Past Presentations** 
+
+Date               | Topic/Title                 | Overview                                |Presenters     | Materials 
  -------------      | --------------------------- | --------------------------------------- | ------------- | ------------
 January 8, 2019  | SAS Macros| Overview of how SAS macros can be created and utilized.|Pan Zhaoxing | [Resources](https://github.com/smithderek/CUCCBiostats/tree/master/Presentations/SAS%20Macros)
  November 13, 2018  | SAS PROC SQL | One of the primary utilities of Structured Query Language (SQL) is its ability to query data, which is the process of extracting data into a report.  Understanding how to query data is necessary to perform other processes such as performing subqueries, concatenating data using set operators, and combining data horizontally using joins. Jud will teach how to use all clauses in a SELECT statement to query data. **Note: this seminar will be in the Cancer Center board room (6th floor building 500 from 11am-1pm)**| Jud Blatchford| [Resources](https://github.com/smithderek/CUCCBiostats/tree/master/Presentations/SAS%20PROC%20SQL)
